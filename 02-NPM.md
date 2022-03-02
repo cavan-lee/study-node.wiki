@@ -1,4 +1,4 @@
-# 介绍
+# NPM
 
 > npm：Node Package Manager
 >
@@ -6,7 +6,7 @@
 
 
 
-## 项目配置文件
+# 项目配置文件
 
 > package.json
 >
@@ -194,7 +194,7 @@ process.env.NODE_ENV
 
 
 
-## npm 命令
+# npm 命令
 
 - 初始配置文件
 
@@ -315,7 +315,7 @@ process.env.NODE_ENV
 
   
 
-## npx 命令
+# npx 命令
 
 > 使用当前项目的库，如果没有这使用网络上的，但并不安装到本地
 
@@ -329,19 +329,19 @@ npx create-react-app my-react --template
 
 
 
-## npm install 过程	
+# npm install 过程	
 
 ![image-20210620011030933](https://s2.loli.net/2022/02/24/9zVFhAuB2sTo3Ey.png)
 
 
 
-## Yarn
+# Yarn
 
 ![image-20210620013932847](C:\Users\MI\Desktop\我的笔记\img\image-20210620013932847.png)
 
 ---
 
-## 版本规范
+# 版本规范
 
 >遵循 smver规范
 
