@@ -1,4 +1,4 @@
-# NPM
+# 介绍
 
 > npm：Node Package Manager
 >
@@ -11,7 +11,7 @@
 > package.json
 >
 
-### 常见属性
+## 常见属性
 
 - **name**
 
@@ -126,9 +126,9 @@
 
 ```
 
-### 脚本
+## 脚本
 
-#### JS文件中读取package.json中的值
+### JS文件中读取package.json中的值
 
 - 通过 `npm_package_` 前缀，npm 脚本可以拿到 package.json 里面的字段
   - 一定要在 npm 脚本中运行才可以（即 npm run view），直接在命令行中运行JS（即 npm view.js）是拿不到值的
@@ -155,7 +155,7 @@ console.log(process.env.npm_package_version)
 
 ---
 
-#### 通过scripts读取值
+### 通过scripts读取值
 
 *package.json*
 
@@ -168,7 +168,7 @@ console.log(process.env.npm_package_version)
 
 
 
-### cross-env
+## cross-env
 
 > 运行跨平台设置和使用环境变量的脚本
 
